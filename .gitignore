@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+vector_index/
+data/
+raw_text.txt
+clean_text.txt
+chunks.txt
